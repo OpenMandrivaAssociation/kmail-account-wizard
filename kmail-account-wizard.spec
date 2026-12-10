@@ -5,7 +5,7 @@
 
 Summary:	Account wizard for KMail
 Name:		kmail-account-wizard
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -48,6 +48,7 @@ BuildRequires:	cmake(Qt6QuickControls2)
 BuildRequires:	pkgconfig(shared-mime-info)
 BuildRequires:	cmake(QGpgme)
 BuildRequires:	cmake(Qt6Keychain)
+BuildRequires:	cmake(KF6KirigamiAddons)
 
 BuildSystem:	cmake
 BuildOption:	-DBUILD_PYTHON_BINDINGS:BOOL=OFF
